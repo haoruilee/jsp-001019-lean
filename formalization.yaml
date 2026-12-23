@@ -1,0 +1,42 @@
+version: "v0.4"
+project:
+  name: "JSP-001019: Erdős Problem #1214 (The Support Problem for Integers)"
+  description: >-
+    Complete pure-Mathlib Lean 4 (v4.36.0) clean-room formalization of Erdős
+    Problem #1214 (Corrales-Rodrigáñez & Schoof 1997): if x, y ≥ 1 satisfy
+    supp(x^n - 1) = supp(y^n - 1) for all n ≥ 1, then x = y. Proved via
+    Bang/Zsigmondy primitive prime divisors for the multiplicatively dependent
+    case and Kummer extensions compared via the simple pole of Dedekind zeta
+    functions at s = 1 for the multiplicatively independent case.
+  authors:
+    - "Haorui Lee"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Haorui Lee"
+classification:
+  arxiv: []
+  msc2020:
+    - "11A41"
+    - "11R42"
+    - "11R20"
+sources:
+  - title: "The support problem and its elliptic analogue"
+    authors:
+      - "C. Corrales-Rodrigáñez"
+      - "R. Schoof"
+    year: 1997
+    venue: "J. Number Theory 64 (1997), 276–290"
+    type: "paper"
+    relationship: "proof_basis"
+    note: "Clean-room pure-Mathlib proof combining primitive prime divisors (dependent case) with Kummer extensions and Dedekind zeta residue comparison at s = 1 (independent case)."
+  - title: "Formal Conjectures: ErdosProblems/1214.lean"
+    url: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1214.lean"
+    type: "web discussion"
+    relationship: "statement_source"
+    note: "Statement matched verbatim for Erdős Problem '#1214'."
+automation:
+  methods:
+    - "manual"
+    - "llm-assisted"
+review:
+  status: "self-checked"
