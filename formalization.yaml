@@ -14,7 +14,8 @@ project:
   responsible_maintainers:
     - "Haorui Lee"
 classification:
-  arxiv: []
+  arxiv:
+    - "math.NT"
   msc2020:
     - "11A41"
     - "11R42"
@@ -24,19 +25,21 @@ sources:
     authors:
       - "C. Corrales-Rodrigáñez"
       - "R. Schoof"
-    year: 1997
-    venue: "J. Number Theory 64 (1997), 276–290"
+    location: "https://doi.org/10.1006/jnth.1997.2114"
     type: "paper"
-    relationship: "proof_basis"
-    note: "Clean-room pure-Mathlib proof combining primitive prime divisors (dependent case) with Kummer extensions and Dedekind zeta residue comparison at s = 1 (independent case)."
+    relationship: "formalizes"
+    note: "J. Number Theory 64 (1997), 276–290. Clean-room pure-Mathlib proof combining primitive prime divisors (dependent case) with Kummer extensions and Dedekind zeta residue comparison at s = 1 (independent case)."
   - title: "Formal Conjectures: ErdosProblems/1214.lean"
-    url: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1214.lean"
+    location: "https://github.com/google-deepmind/formal-conjectures/blob/main/FormalConjectures/ErdosProblems/1214.lean"
     type: "web discussion"
-    relationship: "statement_source"
+    relationship: "background"
     note: "Statement matched verbatim for Erdős Problem '#1214'."
 automation:
   methods:
-    - "manual"
-    - "llm-assisted"
+    - method: "manual"
+      prompting_notes: "Human direction, mathematical review, and verification by Haorui Lee."
+    - method: "llm-assisted"
+      framework: "AI coding agents under human direction and independent verification"
+      prompting_notes: "Clean-room pure-Mathlib v4.36.0 proof with zero sorry, zero custom axioms, and zero native_decide."
 review:
   status: "self-checked"
